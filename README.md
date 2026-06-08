@@ -1,9 +1,5 @@
 <!-- INÍCIO DO CÓDIGO DO PERFIL -->
 
-<!-- BANNER PRINCIPAL -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=0:363636,100:2F4F4F&height=220&section=header&text=Rayanne%20Alvila&fontSize=50&fontColor=FFD700&animation=fadeIn&fontAlignY=35&desc=Front-End%20React%20Developer%20|%20ADS&descAlignY=60&descOffset=10" alt="Banner Rayanne Alvila">
-</p>
 
 <!-- SAUDAÇÃO E SUBTÍTULO -->
 <h1 align="center">
