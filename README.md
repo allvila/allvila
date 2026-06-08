@@ -1,6 +1,5 @@
 <!-- INÍCIO DO CÓDIGO DO PERFIL -->
 
-
 <!-- SAUDAÇÃO E SUBTÍTULO -->
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/MartinVeric/MartinVeric/main/assets/handshake.gif" width="30px">
@@ -57,7 +56,7 @@ Sou uma desenvolvedora apaixonada pelo ecossistema **React**. Atualmente cursand
 <!-- SEÇÃO DE CONTATO -->
 <h2 align="center">Vamos nos conectar e evoluir juntos!</h2>
 <p align="center">
-  <a href="www.linkedin.com/in/alvila" target="_blank">
+  <a href="https://www.linkedin.com/in/rayanne-alvila-8232491b4" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:alvilaray@gmail.com">
